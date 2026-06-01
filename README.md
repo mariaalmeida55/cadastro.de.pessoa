@@ -1,1 +1,1 @@
-# cadastro.de.pessoa
+# cadastro-de-pessoa
